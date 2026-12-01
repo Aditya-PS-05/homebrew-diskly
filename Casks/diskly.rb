@@ -1,6 +1,6 @@
 cask "diskly" do
-  version "0.9.0"
-  sha256 "aa9cb3cdd4808b72b7c9e5e692731874e723d215386cfd8536276051a83821e5"
+  version "0.9.1"
+  sha256 "23d2306b2f00c47ff0614a71972aa669d59260979dce44a660cf80238ce7b6ce"
 
   url "https://diskly.net/download/releases/Diskly-#{version}.dmg"
   name "Diskly"
@@ -13,7 +13,6 @@ cask "diskly" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Diskly.app"
